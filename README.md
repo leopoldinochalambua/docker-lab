@@ -231,22 +231,24 @@ Não reutilize essas configurações em produção. Também **não versione segr
 
 ## Roadmap do manual
 
-| Módulo | Tema | Status |
-| ------ | ---- | ------ |
-| 01 | Instalação, arquitetura e fundamentos | Concluído |
-| 02 | Comandos estruturais e ciclo de vida | Concluído |
-| 03 | Docker Images: melhores práticas e multistage build | Em breve |
-| 04 | Persistência de dados com volumes | Em breve |
-| 05 | Plugins de volumes e armazenamento distribuído | Em breve |
-| 06 | Engenharia de redes no Docker | Em breve |
-| 07 | Orquestração local com Docker Compose | Em breve |
-| 08 | Algoritmo de consenso Raft e introdução ao Docker Swarm | Em breve |
-| 09 | Docker Swarm: registros, services e tasks | Em breve |
-| 10 | Docker Swarm: gestão avançada de stacks | Em breve |
-| 11 | Monitorização avançada (Prometheus, Node Exporter, Grafana e cAdvisor) | Em breve |
-| 12 | Ferramentas de ecossistema (Swarmpit, Portainer, Harbor e outras) | Em breve |
-| 13 | Transição e fundamentos de Kubernetes | Em breve |
-| 14 | Projeto final profissional com Docker e Kubernetes | Em breve |
+O material de cada módulo está na pasta [`recursos/`](recursos/), em Markdown. As imagens ficam em [`imagens/`](imagens/).
+
+| Módulo | Tema | Status | Material |
+| ------ | ---- | ------ | -------- |
+| 01 | Instalação, arquitetura e fundamentos | Concluído | [Capítulo 01](recursos/capitulo-01-fundamentos-e-instalacao.md) |
+| 02 | Comandos estruturais e ciclo de vida | Concluído | - |
+| 03 | Docker Images: melhores práticas e multistage build | Em breve | — |
+| 04 | Persistência de dados com volumes | Em breve | — |
+| 05 | Plugins de volumes e armazenamento distribuído | Em breve | — |
+| 06 | Engenharia de redes no Docker | Em breve | — |
+| 07 | Orquestração local com Docker Compose | Em breve | — |
+| 08 | Algoritmo de consenso Raft e introdução ao Docker Swarm | Em breve | — |
+| 09 | Docker Swarm: registros, services e tasks | Em breve | — |
+| 10 | Docker Swarm: gestão avançada de stacks | Em breve | — |
+| 11 | Monitorização avançada (Prometheus, Node Exporter, Grafana e cAdvisor) | Em breve | — |
+| 12 | Ferramentas de ecossistema (Swarmpit, Portainer, Harbor e outras) | Em breve | — |
+| 13 | Transição e fundamentos de Kubernetes | Em breve | — |
+| 14 | Projeto final profissional com Docker e Kubernetes | Em breve | — |
 
 ## Contribuindo
 
