@@ -1,0 +1,11 @@
+# Estado local do Vagrant
+.vagrant/
+
+# Chaves SSH do laboratório (nunca versionar)
+file/
+key
+key.pub
+
+# Logs e segredos
+*.log
+.env
